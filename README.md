@@ -14,8 +14,8 @@
 Do primeiro `console.log` ao painel em produção. O livro constrói a interface que consome uma API — o outro lado do catálogo que Java, Python e PHP expõem.
 
 <p align="center">
-  [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/javascript-one)
-  [![Amazon](https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge)](https://www.amazon.com.br/dp/B0HG65GXJ8)
+  <a href="https://www.pensarbem.com.br/javascript-one"><img src="https://img.shields.io/badge/Prévia-Pensar_Bem-009739?style=for-the-badge" alt="Prévia e compra"></a>
+  <a href="https://www.amazon.com.br/dp/B0HG65GXJ8"><img src="https://img.shields.io/badge/Amazon-comprar-FF9900?style=for-the-badge" alt="Amazon"></a>
 </p>
 
 ## Arquitetura
@@ -27,9 +27,9 @@ flowchart LR
 ```
 
 
-## Como acompanhar o livro
+## Rodar
 
-O e-book ensina; esta pasta deixa o programa rodando. Entre em `pt`, construa a imagem e abra um terminal nela. Cada capítulo do livro tem uma pasta de exemplos — a versão do arquivo **naquele ponto da história**, não a versão final.
+O livro está em pensarbem.com.br. Aqui é o laboratório: o código da página, na ordem dos capítulos. Entre em `pt`, monte a imagem e abra um terminal.
 
 ```bash
 cd pt
@@ -37,7 +37,7 @@ docker build -t livro .
 docker run --rm -it -v "${PWD}:/projeto" livro bash
 ```
 
-No PowerShell o volume é `"${PWD}:/projeto"`. O projeto final, quando existe, é o sistema inteiro no estado do último capítulo — útil para ver o desenho completo depois de ter construído as peças.
+No PowerShell o volume fica `"${PWD}:/projeto"`. Quando tem `projeto-final/` (ou `projeto/`), é o sistema no último capítulo.
 
 
 O código em português está em [`pt/`](pt/). `capitulos/` acompanha o livro; `projeto-final/`, quando existe, é o sistema no último capítulo.
